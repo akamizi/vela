@@ -32,7 +32,7 @@ jobs:
           persona: regular
           min-severity: medium
           min-confidence: medium
-          version: v1.32.0
+          version: v1.33.1
           advanced-security: false
           config: .github/zizmor.yml
           annotations: true
